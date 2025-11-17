@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SlideShowEntry" load_steps=4 format=3 uid="uid://dj4voopscmou5"]
+
+[ext_resource type="Script" path="res://lessons/slideshow_entry.gd" id="1_m4oty"]
+[ext_resource type="Texture2D" uid="uid://copkt78vgp37i" path="res://assets/sophia.png" id="1_oio0t"]
+[ext_resource type="Texture2D" uid="uid://d000xjtr4iqtk" path="res://assets/emotion_regular.png" id="2_r6atb"]
+
+[resource]
+script = ExtResource("1_m4oty")
+expression = ExtResource("2_r6atb")
+character = ExtResource("1_oio0t")
+text = "Hello World"
